@@ -41,12 +41,13 @@ Hi! I'm Dani, an Informatics student who enjoys exploring technology, building p
 
 \<div align="center">
 
-\<img src="[https://img.shields.io/badge/Antigravity-IDE-151B23?style=for-the-badge&labelColor=2EA44F](https://img.shields.io/badge/Antigravity-IDE-151B23?style=for-the-badge\&labelColor=2EA44F)" />
-\<img src="[https://img.shields.io/badge/Antigravity-GUI-151B23?style=for-the-badge&labelColor=2EA44F](https://img.shields.io/badge/Antigravity-GUI-151B23?style=for-the-badge\&labelColor=2EA44F)" />
+\<img src="[https://img.shields.io/badge/Antigravity_IDE-2EA44F?style=for-the-badge&logo=google&logoColor=white](https://img.shields.io/badge/Antigravity_IDE-2EA44F?style=for-the-badge\&logo=google\&logoColor=white)" /> \<img src="[https://img.shields.io/badge/Antigravity_GUI-17202A?style=for-the-badge&logo=google&logoColor=white](https://img.shields.io/badge/Antigravity_GUI-17202A?style=for-the-badge\&logo=google\&logoColor=white)" />
 
 \<br/>\<br/>
 
-\<a href="[https://gemini.google.com/](https://gemini.google.com/)"> \<img src="[https://img.shields.io/badge/Gemini-Google-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white](https://img.shields.io/badge/Gemini-Google-4285F4?style=for-the-badge\&logo=googlegemini\&logoColor=white)"/> \</a> \<a href="[https://chatgpt.com/](https://chatgpt.com/)"> \<img src="[https://img.shields.io/badge/ChatGPT-OpenAI-10A37F?style=for-the-badge&logo=openai&logoColor=white](https://img.shields.io/badge/ChatGPT-OpenAI-10A37F?style=for-the-badge\&logo=openai\&logoColor=white)"/> \</a> \<a href="[https://claude.ai/](https://claude.ai/)"> \<img src="[https://img.shields.io/badge/Claude-Anthropic-D97757?style=for-the-badge&logo=anthropic&logoColor=white](https://img.shields.io/badge/Claude-Anthropic-D97757?style=for-the-badge\&logo=anthropic\&logoColor=white)"/> \</a>
+\<a href="[https://gemini.google.com/](https://gemini.google.com/)">\<img src="[https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white](https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge\&logo=googlegemini\&logoColor=white)"/>\</a>
+\<a href="[https://chatgpt.com/](https://chatgpt.com/)">\<img src="[https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge&logo=openai&logoColor=white](https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge\&logo=openai\&logoColor=white)"/>\</a>
+\<a href="[https://claude.ai/](https://claude.ai/)">\<img src="[https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white](https://img.shields.io/badge/Claude-D97757?style=for-the-badge\&logo=anthropic\&logoColor=white)"/>\</a>
 
 \</div>
 
@@ -56,22 +57,22 @@ Hi! I'm Dani, an Informatics student who enjoys exploring technology, building p
 
 \<div align="center">
 
-\<a href="[https://github.com/dani-dev22/MiniProject_UAS-PBO](https://github.com/dani-dev22/MiniProject_UAS-PBO)"> \<img src="[https://img.shields.io/badge/MiniProject_UAS--PBO-Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white](https://img.shields.io/badge/MiniProject_UAS--PBO-Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)"/> \</a>
+\<a href="[https://github.com/dani-dev22/MiniProject_UAS-PBO](https://github.com/dani-dev22/MiniProject_UAS-PBO)"> \<img src="[https://img.shields.io/badge/MiniProject_UAS_PBO-Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white](https://img.shields.io/badge/MiniProject_UAS_PBO-Java-ED8B00?style=for-the-badge\&logo=openjdk\&logoColor=white)"/> \</a>
 
-\<a href="[https://github.com/dani-dev22/MiniProject_UAS-STD](https://github.com/dani-dev22/MiniProject_UAS-STD)"> \<img src="[https://img.shields.io/badge/MiniProject_UAS--STD-C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white](https://img.shields.io/badge/MiniProject_UAS--STD-C%2B%2B-00599C?style=for-the-badge\&logo=cplusplus\&logoColor=white)"/> \</a>
+\<a href="[https://github.com/dani-dev22/MiniProject_UAS-STD](https://github.com/dani-dev22/MiniProject_UAS-STD)"> \<img src="[https://img.shields.io/badge/MiniProject_UAS_STD-C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white](https://img.shields.io/badge/MiniProject_UAS_STD-C%2B%2B-00599C?style=for-the-badge\&logo=cplusplus\&logoColor=white)"/> \</a>
 
 \<a href="[https://github.com/dani-dev22/Praktikum](https://github.com/dani-dev22/Praktikum)"> \<img src="[https://img.shields.io/badge/Praktikum-HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/Praktikum-HTML-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)"/> \</a>
 
-\<a href="[https://github.com/dani-dev22/antigravity-skills-library](https://github.com/dani-dev22/antigravity-skills-library)"> \<img src="[https://img.shields.io/badge/Antigravity-Skills_Library-2EA44F?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Antigravity-Skills_Library-2EA44F?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
+\<a href="[https://github.com/dani-dev22/antigravity-skills-library](https://github.com/dani-dev22/antigravity-skills-library)"> \<img src="[https://img.shields.io/badge/Antigravity_Skills_Library-2EA44F?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Antigravity_Skills_Library-2EA44F?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
 
 \</div>
 
-| Project                                                                                | Description                 |
-| :------------------------------------------------------------------------------------- | :-------------------------- |
-| [MiniProject UAS PBO](https://github.com/dani-dev22/MiniProject_UAS-PBO)               | Object-Oriented Programming |
-| [MiniProject UAS STD](https://github.com/dani-dev22/MiniProject_UAS-STD)               | Data Structures             |
-| [Praktikum](https://github.com/dani-dev22/Praktikum)                                   | Semester 3 Practicum        |
-| [Antigravity Skills Library](https://github.com/dani-dev22/antigravity-skills-library) | AI Agent Skills Collection  |
+| Project                                                                                | Description                 | Language |
+| :------------------------------------------------------------------------------------- | :-------------------------- | :------: |
+| [MiniProject UAS PBO](https://github.com/dani-dev22/MiniProject_UAS-PBO)               | Object-Oriented Programming |   Java   |
+| [MiniProject UAS STD](https://github.com/dani-dev22/MiniProject_UAS-STD)               | Data Structures             |    C++   |
+| [Praktikum](https://github.com/dani-dev22/Praktikum)                                   | Semester 3 Practicum        |   HTML   |
+| [Antigravity Skills Library](https://github.com/dani-dev22/antigravity-skills-library) | AI Agent Skills Collection  |     -    |
 
 ---
 
