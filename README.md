@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2ea44f&height=200&section=header&text=Halo,%20gw%20Dani%20👋&fontSize=44&fontColor=ffffff&fontAlignY=36" width="100%" alt="Halo, gw Dani" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2EA44F&center=true&vCenter=true&width=520&lines=Mahasiswa+UKRI;Ngoding+Java%2C+C%2B%2B%2C+dan+Web;Masih+belajar%2C+terus+ngoprek+🚀" alt="Typing animation" />
+<img src="https://capsule-render.vercel.app/api?type=transparent&height=60&text=Mahasiswa%20UKRI%20%7C%20Java%20%7C%20C%2B%2B%20%7C%20Web&fontSize=22&fontColor=2EA44F&animation=fadeIn" alt="Mahasiswa UKRI, Java, C++, Web" />
 
 </div>
 
