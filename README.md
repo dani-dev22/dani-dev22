@@ -39,8 +39,8 @@ Hi! I'm **Dani**, an Informatics student who enjoys exploring technology, buildi
 
 ### 🚀 AI & Development Tools
 
-<img src="https://img.shields.io/badge/Antigravity-IDE-161B22?style=for-the-badge&logo=google&logoColor=white&labelColor=2EA44F" alt="Antigravity IDE" />&nbsp;
-<img src="https://img.shields.io/badge/Antigravity-GUI-161B22?style=for-the-badge&logo=google&logoColor=white&labelColor=2EA44F" alt="Antigravity GUI" />
+<img src="https://img.shields.io/badge/Antigravity-IDE-21262D?style=for-the-badge&logo=google&logoColor=white&labelColor=2EA44F" alt="Antigravity IDE" />&nbsp;
+<img src="https://img.shields.io/badge/Antigravity-GUI-21262D?style=for-the-badge&logo=google&logoColor=white&labelColor=2EA44F" alt="Antigravity GUI" />
 
 <br/><br/>
 
@@ -72,7 +72,7 @@ Hi! I'm **Dani**, an Informatics student who enjoys exploring technology, buildi
   <tr>
     <td width="50%" valign="top" align="left">
       <a href="https://github.com/dani-dev22/Praktikum"><strong>🌐 Praktikum</strong></a><br/>
-      <sub>Semester 3 Web Development practicum archive.</sub><br/><br/>
+      <sub>Semester 3 web dev practicum.</sub><br/><br/>
       <img src="https://img.shields.io/badge/HTML-Semester_3_Practicum-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML Practicum" />
     </td>
     <td width="50%" valign="top" align="left">
@@ -100,7 +100,7 @@ Hi! I'm **Dani**, an Informatics student who enjoys exploring technology, buildi
 
 <br/><br/>
 
-<img width="75%" src="https://github-readme-streak-stats.herokuapp.com/?user=dani-dev22&theme=dark&background=0D1117&border=30363D&stroke=21262D&ring=2EA44F&fire=2EA44F&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=2EA44F&sideLabels=8B949E&dates=8B949E&hide_border=true" alt="GitHub Streak Stats" />
+<img width="75%" src="https://github-readme-streak-stats.herokuapp.com/?user=dani-dev22&theme=dark&background=0D1117&border=30363D&stroke=21262D&ring=2EA44F&fire=2EA44F&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=2EA44F&sideLabels=8B949E&dates=8B949E&hide_border=false" alt="GitHub Streak Stats" />
 
 </div>
 
@@ -149,9 +149,6 @@ Hi! I'm **Dani**, an Informatics student who enjoys exploring technology, buildi
 <br/><br/>
 
 <sub>Thanks for stopping by! Have a great day 👋</sub>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2EA44F,55:123C2A,100:080D13&height=130&section=footer" width="100%" alt="Dani Dev Footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2EA44F,55:123C2A,100:080D13&height=100&section=footer" width="100%" alt="Dani Dev Footer" />
 
 </div>
