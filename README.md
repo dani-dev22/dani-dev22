@@ -1,13 +1,13 @@
  <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101820,50:153D2B,100:2EA44F&height=220&section=header&text=Hello,%20I'm%20Dani!%20👋&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Developer%20in%20Progress%20%7C%20Tech%20Enthusiast&descSize=16&descAlignY=60&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080D13,45:123C2A,100:2EA44F&height=240&section=header&text=DANI%20DEV&fontSize=58&fontColor=FFFFFF&fontAlignY=38&desc=INFORMATICS%20STUDENT%20%7C%20DEVELOPER%20%7C%20AI%20ENTHUSIAST&descSize=14&descAlignY=58&animation=fadeIn" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=2EA44F&center=true&vCenter=true&width=550&lines=Informatics+Student+%40+UKRI;Learning+Java+%2F+C%2B%2B+%2F+Web+Development;Building+Projects%2C+One+Step+at+a+Time;Always+Learning+Something+New" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=2EA44F&center=true&vCenter=true&width=650&lines=Building+Ideas+Into+Reality.;Learning+%26+Exploring+New+Technologies.;Coding+with+Java%2C+C%2B%2B+%26+Web.;Exploring+the+World+of+AI+Development." />
 
 <br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=dani-dev22&color=2EA44F&style=flat-square&label=PROFILE+VIEWS)
-![GitHub Followers](https://img.shields.io/github/followers/dani-dev22?style=flat-square&color=2EA44F&label=Followers)
+<img src="https://komarev.com/ghpvc/?username=dani-dev22&style=for-the-badge&color=2EA44F&label=PROFILE+VIEWS" />
+<img src="https://img.shields.io/github/followers/dani-dev22?style=for-the-badge&color=161B22&labelColor=2EA44F&label=FOLLOWERS" />
 
 </div>
 
@@ -15,79 +15,104 @@
 
 ## 👨‍💻 About Me
 
-```yaml
-name: Dani
-username: dani-dev22
-education: Informatics Student @ UKRI
-status: Learning & Building
-focus:
-  - Object-Oriented Programming
-  - Data Structures & Algorithms
-  - Web Development
-  - Software Engineering
-currently_learning:
-  - Java
-  - C++
-  - HTML & CSS
-interests:
-  - Technology
-  - Open Source
-  - Automation
-  - AI & Development Tools
-```
+Hi! I'm Dani, an Informatics student who enjoys exploring technology, building projects, and learning new things in software development.
 
-- 🎓 Mahasiswa Universitas Kebangsaan Republik Indonesia.
-- 📚 Sedang menjalani perkuliahan semester 3.
-- 💻 Senang eksplorasi teknologi dan pengembangan software.
-- 🤝 Terbuka untuk kolaborasi project dan belajar bareng.
-
-## ⚡ Tech Stack
+- 🎓 Informatics Student at UKRI
+- 💻 Currently exploring Java, C++, and Web Development
+- 🧠 Interested in AI, automation, and software engineering
+- 🔍 Enjoy experimenting with AI-powered development tools
+- 🤝 Open to learning, collaboration, and new projects
 
 <div align="center">
 
-**Languages & Development**
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:10251C,100:0D1117&height=2&section=header" width="100%"/>
+
+## ⚙️ Tech Stack & Technologies
+
+### 💻 Programming Languages
 
 <img src="https://skillicons.dev/icons?i=java,cpp,html,css,js&theme=dark" />
 
-<br/><br/>
+### 🛠️ Development Environment
 
-**Tools & Environment**
+<img src="https://skillicons.dev/icons?i=git,github,vscode,idea&theme=dark" />
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,idea,vscode&theme=dark" />
+### 🚀 AI & Development Tools
+
+<img src="https://img.shields.io/badge/Antigravity%20IDE-171717?style=for-the-badge&logo=google&logoColor=8AB4F8"/>
+<img src="https://img.shields.io/badge/Antigravity%20GUI-17202A?style=for-the-badge&logo=google&logoColor=8AB4F8"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white"/>
+<img src="https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge&logo=openai&logoColor=white"/>
+<img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white"/>
 
 </div>
 
+---
+
 ## 🚀 Featured Projects
 
-| Project | Description | Stack |
-|:---|:---|:---:|
-| [MiniProject UAS PBO](https://github.com/dani-dev22/MiniProject_UAS-PBO) | Object-Oriented Programming Project | Java |
-| [MiniProject UAS STD](https://github.com/dani-dev22/MiniProject_UAS-STD) | Data Structures Project | C++ |
-| [Praktikum](https://github.com/dani-dev22/Praktikum) | Semester 3 Programming Practicum | HTML |
-| [Antigravity Skills Library](https://github.com/dani-dev22/antigravity-skills-library) | Collection of AI Agent Skills | - |
+<div align="center">
+
+<a href="https://github.com/dani-dev22/MiniProject_UAS-PBO">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=dani-dev22&repo=MiniProject_UAS-PBO&theme=github_dark&hide_border=true&title_color=2EA44F" />
+</a>
+<a href="https://github.com/dani-dev22/MiniProject_UAS-STD">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=dani-dev22&repo=MiniProject_UAS-STD&theme=github_dark&hide_border=true&title_color=2EA44F" />
+</a>
+<a href="https://github.com/dani-dev22/Praktikum">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=dani-dev22&repo=Praktikum&theme=github_dark&hide_border=true&title_color=2EA44F" />
+</a>
+<a href="https://github.com/dani-dev22/antigravity-skills-library">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=dani-dev22&repo=antigravity-skills-library&theme=github_dark&hide_border=true&title_color=2EA44F" />
+</a>
+
+</div>
+
+---
 
 ## 📊 GitHub Analytics
 
 <div align="center">
 
-<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=dani-dev22&theme=github_dark" />
+<img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=dani-dev22&theme=github_dark"/>
 
 <br/>
 
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=dani-dev22&theme=github_dark" />
-<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=dani-dev22&theme=github_dark" />
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=dani-dev22&theme=github_dark"/>
+<img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=dani-dev22&theme=github_dark"/>
 
 <br/><br/>
 
-<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=dani-dev22&theme=github-dark-blue&hide_border=true&ring=2EA44F&fire=2EA44F&currStreakLabel=2EA44F" />
+<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=dani-dev22&theme=github-dark-blue&hide_border=true&ring=2EA44F&fire=2EA44F&currStreakLabel=2EA44F"/>
 
 </div>
 
-## 🟩 Contribution Activity
+---
+
+## 📈 Contribution Graph
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=dani-dev22&bg_color=0d1117&color=2ea44f&line=2ea44f&point=ffffff&area=true&hide_border=true" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=dani-dev22&bg_color=0d1117&color=2ea44f&line=2ea44f&point=ffffff&area=true&hide_border=true&radius=12" width="100%"/>
+
+</div>
+
+---
+
+## 🧪 Currently Exploring
+
+<div align="center">
+
+| Area | Focus |
+|:---:|:---|
+| 💻 Development | Java, C++, Web Development |
+| 🤖 Artificial Intelligence | Gemini, ChatGPT, Claude |
+| ⚡ AI Development | Antigravity IDE & GUI |
+| 🧩 Problem Solving | OOP, Data Structures & Algorithms |
+| 🛠️ Engineering | Software Development & Automation |
 
 </div>
 
@@ -95,14 +120,22 @@ interests:
 
 <div align="center">
 
-### 💭 A Little Reminder
+### 💡 Developer Mindset
 
-*"Keep learning. Keep building. Keep improving."*
+**Learn. Build. Experiment. Improve.**
+
+*"Every project is an opportunity to learn something new."*
 
 <br/>
 
-**Thanks for visiting my profile!**
+<a href="https://github.com/dani-dev22">
+<img src="https://img.shields.io/badge/Explore%20My%20GitHub-161B22?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2EA44F,50:153D2B,100:101820&height=120&section=footer" width="100%" />
+<br/><br/>
+
+<sub>Thanks for stopping by! Have a great day 👋</sub>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2EA44F,55:123C2A,100:080D13&height=140&section=footer" width="100%"/>
 
 </div>
